@@ -1,0 +1,6 @@
+{
+  "name": "Leopard Courier",
+  "description": "AI-powered Operations and Courier Rider Route Assistant for rawalpindi courier areas, real-time voice, image slip scanning, and action automation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

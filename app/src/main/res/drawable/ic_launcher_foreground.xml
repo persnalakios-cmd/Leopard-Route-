@@ -1,0 +1,30 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Beautiful isometric delivery cargo box and modern shipping icon in the center -->
+    <path
+        android:fillColor="#F59E0B"
+        android:pathData="M28,40 L54,26 L80,40 L54,54 Z" /> <!-- Top of box -->
+    <path
+        android:fillColor="#D97706"
+        android:pathData="M28,40 L54,54 L54,82 L28,68 Z" /> <!-- Left side -->
+    <path
+        android:fillColor="#B45309"
+        android:pathData="M54,54 L80,40 L80,68 L54,82 Z" /> <!-- Right side -->
+    <!-- Shipping label sticker on the right side -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M60,49 L74,42 L74,54 L60,61 Z" />
+    <!-- Delivery speed lines trailing the box -->
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M14,46 L24,46 L24,48 L14,48 Z" />
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M16,53 L26,53 L26,55 L16,55 Z" />
+    <path
+        android:fillColor="#3B82F6"
+        android:pathData="M12,60 L22,60 L22,62 L12,62 Z" />
+</vector>
